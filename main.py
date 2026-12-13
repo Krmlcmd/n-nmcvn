@@ -1,2 +1,2 @@
-print("Hello students")
-print("Hello guys")
+print("Hello Teacher")
+print("have a god day")
